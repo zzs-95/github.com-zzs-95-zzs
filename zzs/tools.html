@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tools �?zzs</title>
+  <meta name="description" content="zzs 文档处理工具集：PDF 转换、Markdown 编辑、JSON 格式化……本地运行，安全快捷�?>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="主导�?>
+    <a href="index.html" class="nav-logo" aria-label="zzs 首页">zzs</a>
+    <ul class="nav-links">
+      <li><a href="games.html">Games</a></li>
+      <li><a href="tools.html" class="active">Tools</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a href="https://github.com/zzs-95/zzs" class="nav-github" target="_blank" rel="noopener noreferrer">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+      </svg>
+      GitHub
+    </a>
+    <button class="nav-toggle" aria-label="切换菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main class="page">
+    <!-- Hero -->
+    <section class="hero page-transition" style="min-height:auto;padding-top:9rem;padding-bottom:3rem;">
+      <p class="hero-eyebrow">Document Utilities</p>
+      <h1>
+        文档<span class="accent">工具</span><br>
+        高效处理日常
+      </h1>
+      <p class="hero-desc">
+        本地运行的文档处理工具集。不上传服务器，不收集数据。隐私优先，开源透明�?      </p>
+    </section>
+
+    <!-- Tools Grid -->
+    <section class="section" style="padding-top:0;">
+      <div class="tools-grid">
+
+        <div class="tool-card reveal" id="pdf">
+          <div class="tool-icon">📄</div>
+          <h3>PDF Converter</h3>
+          <p>PDF 格式转换器，支持 PDF �?Markdown、TXT、HTML。自动提取文本，保留基础排版结构�?/p>
+          <div class="tool-tags">
+            <span class="tag">Python</span>
+            <span class="tag">pdfplumber</span>
+          </div>
+        </div>
+
+        <div class="tool-card reveal" id="json">
+          <div class="tool-icon">{ }</div>
+          <h3>JSON Formatter</h3>
+          <p>在线 JSON 格式化、压缩、验证与路径查询。快速定位错误，支持语法高亮和树状视图�?/p>
+          <div class="tool-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Vue</span>
+          </div>
+        </div>
+
+        <div class="tool-card reveal" id="markdown">
+          <div class="tool-icon">✍️</div>
+          <h3>Markdown Editor</h3>
+          <p>实时预览�?Markdown 编辑器，支持表格、代码高亮、任务列表，一键导�?HTML / PDF�?/p>
+          <div class="tool-tags">
+            <span class="tag">React</span>
+            <span class="tag">CodeMirror</span>
+          </div>
+        </div>
+
+        <div class="tool-card reveal" id="regex">
+          <div class="tool-icon">🔍</div>
+          <h3>Regex Tester</h3>
+          <p>正则表达式实时测试工具。支持常用正则库，高亮匹配结果，解释捕获组含义�?/p>
+          <div class="tool-tags">
+            <span class="tag">TypeScript</span>
+            <span class="tag">React</span>
+          </div>
+        </div>
+
+        <div class="tool-card reveal" id="color">
+          <div class="tool-icon">🎨</div>
+          <h3>Color Palette</h3>
+          <p>颜色转换与配色工具。支�?HEX / RGB / HSL / CSS 互转，一键生成渐变色和配色方案�?/p>
+          <div class="tool-tags">
+            <span class="tag">Vanilla JS</span>
+            <span class="tag">HSL</span>
+          </div>
+        </div>
+
+        <div class="tool-card reveal" id="time">
+          <div class="tool-icon">🕐</div>
+          <h3>Timezone Converter</h3>
+          <p>多时区时间转换工具。支持北京时间、UTC、东京时间等多城市同时对照，一键复制结果�?/p>
+          <div class="tool-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Intl API</span>
+          </div>
+        </div>
+
+        <div class="tool-card reveal" id="csv">
+          <div class="tool-icon">📊</div>
+          <h3>CSV Viewer</h3>
+          <p>CSV 文件浏览器与编辑器。自动识别分隔符，支持排序、筛选、导出为 Excel 格式�?/p>
+          <div class="tool-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Web Workers</span>
+          </div>
+        </div>
+
+        <div class="tool-card reveal" id="qrcode">
+          <div class="tool-icon">📱</div>
+          <h3>QR Code Generator</h3>
+          <p>二维码生成器。支持网址、文本、WIFI 信息，自定义颜色、大小和纠错级别�?/p>
+          <div class="tool-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">qrcode.js</span>
+          </div>
+        </div>
+
+        <div class="tool-card reveal" id="hash">
+          <div class="tool-icon">🔐</div>
+          <h3>Hash Generator</h3>
+          <p>文本与文件的哈希值计算器。支�?MD5、SHA-1、SHA-256、SHA-512，本地计算不外传�?/p>
+          <div class="tool-tags">
+            <span class="tag">Web Crypto API</span>
+            <span class="tag">TypeScript</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Missing a tool? -->
+    <section class="section reveal" style="text-align:center;padding-top:2rem;">
+      <p style="color:var(--text-muted);font-size:1rem;margin-bottom:1.5rem;">
+        需要的工具还没有？
+      </p>
+      <a href="https://github.com/zzs-95/zzs/issues/new" class="btn-primary" target="_blank" rel="noopener noreferrer">
+        提议新工�?        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" style="margin-top:4rem;">
+    <p class="footer-text">© 2025 zzs �?开源实验空�?/p>
+    <nav class="footer-links" aria-label="页脚导航">
+      <a href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a href="tools.html">Tools</a>
+      <a href="about.html">About</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

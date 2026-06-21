@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>zzs �?实验空间</title>
+  <meta name="description" content="zzs 的实验空间：处理各类文档的小工具，以及闲暇时开发的好玩游戏。欢迎有才华的你来体验、共建！">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="主导�?>
+    <a href="index.html" class="nav-logo" aria-label="zzs 首页">zzs</a>
+    <ul class="nav-links">
+      <li><a href="games.html">Games</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a href="https://github.com/zzs-95/zzs" class="nav-github" target="_blank" rel="noopener noreferrer">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+      </svg>
+      GitHub
+    </a>
+    <button class="nav-toggle" aria-label="切换菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main class="page">
+    <!-- Hero -->
+    <section class="hero page-transition">
+      <p class="hero-eyebrow">Welcome to zzs</p>
+      <h1>
+        文档处理<br>
+        <span class="accent">趣味游戏</span><br>
+        无限探索
+      </h1>
+      <p class="hero-desc">
+        zzs 是一个开放的技术实验空间——这里既有实用的文档处理工具，也有纯粹为好玩而生的轻量游戏。代码开源，欢迎共建�?      </p>
+      <div class="hero-actions">
+        <a href="games.html" class="btn-primary">
+          探索游戏
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <a href="tools.html" class="btn-secondary">
+          查看工具
+        </a>
+      </div>
+
+      <!-- Floating project preview cards -->
+      <div class="hero-cards" aria-hidden="true">
+        <div class="hero-card">
+          <div class="hero-card-icon">📄</div>
+          <div class="hero-card-label">PDF �?Markdown</div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon">🎮</div>
+          <div class="hero-card-label">Typing Speed</div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon">🎯</div>
+          <div class="hero-card-label">Memory Match</div>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num" data-count="5">0</div>
+          <div class="stat-label">开源项�?/div>
+        </div>
+        <div>
+          <div class="stat-num" data-count="3">0</div>
+          <div class="stat-label">趣味游戏</div>
+        </div>
+        <div>
+          <div class="stat-num" data-count="9">0</div>
+          <div class="stat-label">文档工具</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section">
+      <div class="section-header reveal">
+        <div>
+          <p class="section-tag">Featured</p>
+          <h2>精选项�?/h2>
+          <p class="section-desc">从工具到游戏，每一个项目都是一次小小的创造实验�?/p>
+        </div>
+        <a href="tools.html" class="btn-secondary" style="white-space:nowrap;">
+          查看全部
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Game: Typing Speed -->
+        <article class="project-card reveal" onclick="location.href='games.html#typing'" style="cursor:pointer;">
+          <div class="project-card-visual">
+            ⌨️
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-tags">
+              <span class="tag accent">Game</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <h3>Typing Speed</h3>
+            <p>打字速度测试游戏，支持多种语言和难度等级，实时显示 WPM 和准确率，适合练习盲打�?/p>
+            <div class="project-card-footer">
+              <span style="font-size:0.8rem;color:var(--text-muted);">点击体验 �?/span>
+              <span class="card-link">
+                查看详情
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tool: PDF Converter -->
+        <article class="project-card reveal" onclick="location.href='tools.html#pdf'" style="cursor:pointer;">
+          <div class="project-card-visual" style="background:#eef5ff;">
+            📄
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-tags">
+              <span class="tag accent">Tool</span>
+              <span class="tag">Python</span>
+            </div>
+            <h3>PDF Converter</h3>
+            <p>本地运行�?PDF 格式转换工具，支�?PDF �?Markdown、TXT、HTML，保留排版结构�?/p>
+            <div class="project-card-footer">
+              <span style="font-size:0.8rem;color:var(--text-muted);">点击查看 �?/span>
+              <span class="card-link">
+                查看详情
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Game: Memory Match -->
+        <article class="project-card reveal" onclick="location.href='games.html#memory'" style="cursor:pointer;">
+          <div class="project-card-visual" style="background:#fff8e1;">
+            🧩
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-tags">
+              <span class="tag accent">Game</span>
+              <span class="tag">React</span>
+            </div>
+            <h3>Memory Match</h3>
+            <p>经典记忆配对卡片游戏，支持自定义图案和难度，计时挑战模式，适合休闲放松�?/p>
+            <div class="project-card-footer">
+              <span style="font-size:0.8rem;color:var(--text-muted);">点击体验 �?/span>
+              <span class="card-link">
+                查看详情
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tool: JSON Formatter -->
+        <article class="project-card reveal" onclick="location.href='tools.html#json'" style="cursor:pointer;">
+          <div class="project-card-visual" style="background:#f0f0f0;">
+            { }
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-tags">
+              <span class="tag accent">Tool</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <h3>JSON Formatter</h3>
+            <p>在线 JSON 格式化与验证工具，支持美化、压缩、路径查询，快速定位和修复 JSON 错误�?/p>
+            <div class="project-card-footer">
+              <span style="font-size:0.8rem;color:var(--text-muted);">点击使用 �?/span>
+              <span class="card-link">
+                查看详情
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA Band -->
+    <section class="section reveal" style="text-align:center; padding-top:2rem;">
+      <h2 style="font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:1rem;">
+        有想法？一起来玩�?      </h2>
+      <p style="color:var(--text-muted);font-size:1.1rem;margin-bottom:2rem;max-width:480px;margin-left:auto;margin-right:auto;">
+        所有项目均开源，每一行代码都可以查看和改进�?br>无论是提�?Bug、提新功能，还是自己造一个新项目，都欢迎�?      </p>
+      <a href="https://github.com/zzs-95/zzs" class="btn-primary" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+        </svg>
+        �?GitHub 上共�?      </a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" style="margin-top:4rem;">
+    <p class="footer-text">© 2025 zzs �?开源实验空�?/p>
+    <nav class="footer-links" aria-label="页脚导航">
+      <a href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a href="tools.html">Tools</a>
+      <a href="about.html">About</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games �?zzs</title>
+  <meta name="description" content="zzs 的趣味小游戏：打字速度、记忆配对、数字谜题……好玩又练脑，随时来一局�?>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="主导�?>
+    <a href="index.html" class="nav-logo" aria-label="zzs 首页">zzs</a>
+    <ul class="nav-links">
+      <li><a href="games.html" class="active">Games</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a href="https://github.com/zzs-95/zzs" class="nav-github" target="_blank" rel="noopener noreferrer">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+      </svg>
+      GitHub
+    </a>
+    <button class="nav-toggle" aria-label="切换菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main class="page">
+    <!-- Hero -->
+    <section class="hero page-transition" style="min-height:auto;padding-top:9rem;padding-bottom:3rem;">
+      <p class="hero-eyebrow">Play &amp; Create</p>
+      <h1>
+        趣味<span class="accent">游戏</span><br>
+        随时来一局
+      </h1>
+      <p class="hero-desc">
+        纯粹为了好玩而生的轻量游戏。没有内购，没有广告——只有代码和乐趣�?      </p>
+    </section>
+
+    <!-- Games Bento Grid -->
+    <section class="section" style="padding-top:0;">
+      <div class="bento">
+
+        <!-- Puzzle Quest �?Large -->
+        <div class="bento-card large reveal" id="puzzle">
+          <div class="bento-icon">🧩</div>
+          <div>
+            <h3>Puzzle Quest</h3>
+            <p>数字华容道——将打乱的数字方块滑动归位。看似简单，实则烧脑。支�?3×3 / 4×4 / 5×5 三种难度，记录最优步数与用时�?/p>
+          </div>
+          <div class="bento-footer">
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <span class="tag">JavaScript</span>
+              <span class="tag">Canvas</span>
+            </div>
+            <a href="#" class="card-link" style="font-size:0.85rem;">
+              即将上线
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Typing Speed �?Small -->
+        <div class="bento-card small reveal" id="typing" style="background:var(--accent-light);border-color:var(--accent);">
+          <div class="bento-icon-sm">⌨️</div>
+          <div>
+            <h3>Typing Speed</h3>
+            <p>打字速度测试。实�?WPM、准确率、进度条。短语随机，支持中英文�?/p>
+          </div>
+          <div class="bento-footer">
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <span class="tag accent">Ready</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <a href="https://github.com/zzs-95/zzs/tree/main/games/typing-speed" class="card-link" target="_blank" rel="noopener noreferrer" style="font-size:0.85rem;">
+              体验一�?              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Memory Match �?Wide -->
+        <div class="bento-card wide reveal" id="memory">
+          <div style="display:flex;align-items:flex-start;gap:1.5rem;flex-wrap:wrap;">
+            <div class="bento-icon">🧠</div>
+            <div style="flex:1;min-width:200px;">
+              <h3>Memory Match</h3>
+              <p>经典记忆配对游戏。翻转卡片，找到相同的图案。计时挑战模式和无限模式双轨并行。支持自定义图案集（emoji / 几何 / 食物），难度�?4×3 �?6×4�?/p>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:0.75rem;align-items:flex-end;justify-content:space-between;min-width:140px;">
+              <div style="display:flex;gap:0.5rem;flex-wrap:wrap;justify-content:flex-end;">
+                <span class="tag">React</span>
+                <span class="tag">Framer Motion</span>
+              </div>
+              <a href="https://github.com/zzs-95/zzs/tree/main/games/memory-match" class="card-link" target="_blank" rel="noopener noreferrer" style="font-size:0.85rem;">
+                体验一�?                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tetris-style �?Narrow -->
+        <div class="bento-card narrow reveal" id="tetris">
+          <div class="bento-icon-sm">🧱</div>
+          <div>
+            <h3>Block Cascade</h3>
+            <p>方块堆叠消行游戏。致敬经典，增加道具系统和分数排行榜�?/p>
+          </div>
+          <div class="bento-footer">
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <span class="tag">开发中</span>
+              <span class="tag">TypeScript</span>
+            </div>
+            <a href="#" class="card-link" style="font-size:0.85rem;color:var(--text-muted);">
+              敬请期待
+            </a>
+          </div>
+        </div>
+
+        <!-- Sudoku �?Narrow -->
+        <div class="bento-card narrow reveal" id="sudoku">
+          <div class="bento-icon-sm">🔢</div>
+          <div>
+            <h3>Sudoku</h3>
+            <p>数独谜题生成器与求解器。三个难度等级，即时错误提示，高亮同行同列同宫�?/p>
+          </div>
+          <div class="bento-footer">
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <span class="tag">开发中</span>
+              <span class="tag">Vue</span>
+            </div>
+            <a href="#" class="card-link" style="font-size:0.85rem;color:var(--text-muted);">
+              敬请期待
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Join CTA -->
+    <section class="section reveal" style="text-align:center;padding-top:2rem;">
+      <p style="color:var(--text-muted);font-size:1rem;margin-bottom:1.5rem;">
+        有新的游戏想法？
+      </p>
+      <a href="https://github.com/zzs-95/zzs/issues/new" class="btn-primary" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+        </svg>
+        提交游戏建议
+      </a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" style="margin-top:4rem;">
+    <p class="footer-text">© 2025 zzs �?开源实验空�?/p>
+    <nav class="footer-links" aria-label="页脚导航">
+      <a href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a href="tools.html">Tools</a>
+      <a href="about.html">About</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
